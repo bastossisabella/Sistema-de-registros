@@ -6,7 +6,8 @@ const caminhoArquivo = path.join(__dirname, 'registros', 'atendimentos.txt');
         
         `\nCliente: Daniela | Serviço: Atualização 
         \nCliente: Gabriela | Serviço: Backup 
-        \nCliente: Hugo | Serviço: Rede`); 
+        \nCliente: Hugo | Serviço: Rede
+        \nCliente: Marcio | Serviço: Controle`); 
 
     const conteudo = fs.readFileSync(caminhoArquivo, 'utf-8');
 console.log('Histórico:'); 
